@@ -1,0 +1,62 @@
+h1{
+    text-align: center;
+    color: darkgoldenrod;
+    
+}
+
+#heading1{
+    font-size: 40px;
+    background-color: black;
+    color: white;
+    text-align: center;
+}
+
+.paragraph{
+    font-weight: bold;
+    font-style: italic;
+} 
+
+#vip{
+    background-color: blanchedalmond;
+    display: flex;
+    padding: 40px;
+    margin: 30px;
+    border-radius: 20px;
+    
+}
+
+#vip:hover{
+    background-color: darkgoldenrod;
+}
+
+#vip img{
+    margin-right: 30px;
+}
+
+#suprises{
+    display: flex;
+
+}
+
+#suprises img{
+    margin-right: 20px;
+    margin-left: 20px;
+    border-radius: 10px;
+
+}
+
+#suprises:hover{
+    background-color: blueviolet;
+}
+
+button{
+    font-weight: bold;
+    background-color: aliceblue;
+    border-radius: 5px;
+    padding: 5px;
+}
+
+button:hover{
+    background-color: chocolate;
+}
+
